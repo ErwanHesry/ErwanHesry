@@ -25,6 +25,6 @@ I do share lots of photographies on Unsplash. Here are some of them:
 
 If you are curious about stats, here are mine:
 <!-- UNSPLASH-STATS:START -->
-- **Views**: 387,770,398
-- **Downloads**: 2,177,131
+- **Views**: 387,796,578
+- **Downloads**: 2,177,306
 <!-- UNSPLASH-STATS:END -->
